@@ -5,3 +5,6 @@
 - Specialising in ML-based Analytics
 - Minoring in Math
 - Student Researcher under NUS SPUR
+
+## Find Me
+[LinkedIn](https://www.linkedin.com/in/aanya-gupta-88103a305/)
