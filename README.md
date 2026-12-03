@@ -1,1 +1,7 @@
-# Hi, I'm **Aanya**, A Y1 NUS Business Analytics Student
+# Hi, I'm Aanya
+**Y1 NUS Business Analytics Student**
+
+## About me
+- Specialising in ML-based Analytics
+- Minoring in Math
+- Student Researcher under NUS SPUR
